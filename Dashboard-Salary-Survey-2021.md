@@ -6,6 +6,7 @@ Datos disponibles: [data_salary_survey_ask_a_manager](https://docs.google.com/sp
 
 #### Dashboard generado
 
+[dashboard](https://prod-useast-b.online.tableau.com/#/site/uniandesmiad/workbooks/401485?:origin=card_share_link)
 
 #### Variables en Base de Datos Original
 

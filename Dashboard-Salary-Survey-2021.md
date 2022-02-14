@@ -1,8 +1,8 @@
 # Salary Survey 2021 - Ask a Manager
 
-La iniciativa [Ask a Manager](https://www.askamanager.org/2021/04/how-much-money-do-you-make-4.html)...
+La iniciativa [Ask a Manager](https://www.askamanager.org/2021/04/how-much-money-do-you-make-4.html)nos permite conocer a través de encuestas realizadas el salario de personas en su mayoría en Estados Unidos y otras partes del mundo. 
 
-Datos disponibles: [data_salary_survey_ask_a_manager](https://docs.google.com/spreadsheets/d/1IPS5dBSGtwYVbjsfbaMCYIWnOuRmJcbequohNxCyGVw/edit?resourcekey#gid=1625408792)
+Los datos disponibles y utilizados en el análisis a continuación se encuentran en la siguiente ruta: [data_salary_survey_ask_a_manager](https://docs.google.com/spreadsheets/d/1IPS5dBSGtwYVbjsfbaMCYIWnOuRmJcbequohNxCyGVw/edit?resourcekey#gid=1625408792)
 
 #### Dashboard generado
 
@@ -15,50 +15,51 @@ Datos disponibles: [data_salary_survey_ask_a_manager](https://docs.google.com/sp
 
 #### Variables en Base de Datos Original
 
-| Nombre de variable                       | Tipo de Variable   | Descripción de variable | Observaciones |
-| ---------------------------------------- | ------------------ | ----------------------- | ------------- |
-| How old are you?                         | texto              |                         |               |
-| Industry                                 | texto              |                         |               |
-| Job title                                | texto              |                         |               |
-| Additional context on job title          | texto              |                         |               |
-| Annual salary                            | numérica           |                         |               |
-| Other monetary comp                      | numérica           |                         |               |
-| Currency                                 | texto              |                         |               |
-| Currency - other                         | texto              |                         |               |
-| Additional context on income             | texto              |                         |               |
-| Country                                  | texto (geográfica) |                         |               |
-| State                                    | texto (geográfica) |                         |               |
-| City                                     | texto (geográfica) |                         |               |
-| Overall years of professional experience | texto              |                         |               |
-| Years of experience in field             | texto              |                         |               |
-| Highest level of education completed     | texto              |                         |               |
-| Gender                                   | texto              |                         |               |
-| Race                                     | texto              |                         |               |
+| Nombre de variable                       | Tipo de Variable   | Descripción de variable                                      |
+| ---------------------------------------- | ------------------ | ------------------------------------------------------------ |
+| Timestamp                                | Fecha/hora         | Fecha y hora de captura de la encuesta                       |
+| How old are you?                         | texto              | Grupo de edad                                                |
+| Industry                                 | texto              | Industria                                                    |
+| Job title                                | texto              | Cargo que desempeña                                          |
+| Additional context on job title          | texto              | Contexto adicional frente al cargo                           |
+| Annual salary                            | numérica           | Salario anual                                                |
+| Other monetary comp                      | numérica           | Otros componentes salariales                                 |
+| Currency                                 | texto              | Moneda                                                       |
+| Currency - other                         | texto              | Se especifica otra moneda no disponible en la lista anterior |
+| Additional context on income             | texto              | Contexto adicional frente al ingreso                         |
+| Country                                  | texto (geográfica) | País                                                         |
+| State                                    | texto (geográfica) | Estado                                                       |
+| City                                     | texto (geográfica) | Ciudad                                                       |
+| Overall years of professional experience | texto              | Años de experiencia laboral general                          |
+| Years of experience in field             | texto              | Años de experiencia en el campo                              |
+| Highest level of education completed     | texto              | Nivel de educación más alto alcanzado                        |
+| Gender                                   | texto              | Género                                                       |
+| Race                                     | texto              | Raza                                                         |
 
 #### Variables luego de limpieza y modelamiento
 
-| Nombre de variable                       | Tipo de Variable | Descripción de variable | Observaciones |
-| ---------------------------------------- | ---------------- | ----------------------- | ------------- |
-| id                                       |                  |                         |               |
-| Timestamp                                |                  |                         |               |
-| How old are you?                         |                  |                         |               |
-| Industry                                 |                  |                         |               |
-| Job title                                |                  |                         |               |
-| Additional context on job title          |                  |                         |               |
-| Annual salary                            |                  |                         |               |
-| Other monetary comp                      |                  |                         |               |
-| Currency                                 |                  |                         |               |
-| Currency - other                         |                  |                         |               |
-| TRM\_COP                                 |                  |                         |               |
-| Annual salary\_COP                       |                  |                         |               |
-| Additional context on income             |                  |                         |               |
-| Country                                  |                  |                         |               |
-| State                                    |                  |                         |               |
-| City                                     |                  |                         |               |
-| Overall years of professional experience |                  |                         |               |
-| Years of experience in field             |                  |                         |               |
-| Highest level of education completed     |                  |                         |               |
-| Gender                                   |                  |                         |               |
-| Race                                     |                  |                         |               |
+| Nombre de variable                       | Tipo de Variable                    | Descripción de variable                                                                   |
+| ---------------------------------------- | ----------------------------------- | ----------------------------------------------------------------------------------------- |
+| id                                       | numérico                            | Identificación generada para facilitar conteo y análisis                                  |
+| Timestamp                                | Fecha/hora                          | Fecha y hora de captura de la encuesta                                                    |
+| How old are you?                         | texto                               | Grupo de edad                                                                             |
+| Industry                                 | texto                               | Industria                                                                                 |
+| Job title                                | texto                               | Cargo que desempeña                                                                       |
+| Additional context on job title          | texto                               | Contexto adicional frente al cargo                                                        |
+| Annual salary                            | numérica                            | Salario anual                                                                             |
+| Other monetary comp                      | numérica                            | Otros componentes salariales                                                              |
+| Currency                                 | texto                               | Moneda                                                                                    |
+| Currency - other                         | texto                               | Se especifica otra moneda no disponible en la lista anterior                              |
+| TRM\_COP                                 | TRM de la fecha a pesos colombianos | TRM de la fecha de captura de la encuenta para conversión de salarios a pesos colombianos |
+| Annual salary\_COP                       | Salario anual COP                   | Salario anual convertido a pesos colombianos                                              |
+| Additional context on income             | texto                               | Contexto adicional frente al ingreso                                                      |
+| Country                                  | texto (geográfica)                  | País                                                                                      |
+| State                                    | texto (geográfica)                  | Estado                                                                                    |
+| City                                     | texto (geográfica)                  | Ciudad                                                                                    |
+| Overall years of professional experience | texto                               | Años de experiencia laboral general                                                       |
+| Years of experience in field             | texto                               | Años de experiencia en el campo                                                           |
+| Highest level of education completed     | texto                               | Nivel de educación más alto alcanzado                                                     |
+| Gender                                   | texto                               | Género                                                                                    |
+| Race                                     | texto                               | Raza                                                                                      
 
 #### Proceso para limpieza y modelamiento de datos

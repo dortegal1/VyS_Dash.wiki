@@ -63,3 +63,16 @@ Los datos disponibles y utilizados en el análisis a continuación se encuentran
 | Race                                     | texto                               | Raza                                                                                      
 
 #### Proceso para limpieza y modelamiento de datos
+
+**1. Limpieza de campo de país y ciudad**
+
+Utilizando Python se realizó limpieza del campo de país homologando todas las posibles respuestas de los encuestados y que correspondían al mismo país pero podrían estar escritos de diferentes formas.
+
+Se generó un diccionario con el valor de la respuesta en el campo país y el valor correcto por el cuál debería ser reemplazado.
+Para obtener todas las posibles opciones se realizó un distinct o unique del campo Country para conocer todos los posibles valores en el campo y se ordenaron alfabéticamente para identificar fácilmente las duplicidades de formas de escribir un mismo país.
+
+A continuación un ejemplo de algunas opciones encontradas:
+<img width="549" alt="image" src="https://user-images.githubusercontent.com/92416839/153796683-685c71fa-078f-42e4-be46-e0ad28037e82.png">
+
+`data2 = data.replace(dic_countries)`
+

@@ -6,6 +6,9 @@ Datos disponibles: [data_salary_survey_ask_a_manager](https://docs.google.com/sp
 
 #### Variables en Base de Datos Original
 
+![image](https://user-images.githubusercontent.com/92416839/153781357-387f0f44-ed73-4551-90f9-72276d285681.png)
+
+
 #### Variables luego de limpieza y modelamiento
 
 #### Proceso para limpieza y modelamiento de datos

@@ -6,8 +6,25 @@ Datos disponibles: [data_salary_survey_ask_a_manager](https://docs.google.com/sp
 
 #### Variables en Base de Datos Original
 
-![image](https://user-images.githubusercontent.com/92416839/153781357-387f0f44-ed73-4551-90f9-72276d285681.png)
-
+| Nombre de variable                       | Tipo de Variable   | Descripción de variable | Observaciones |
+| ---------------------------------------- | ------------------ | ----------------------- | ------------- |
+| How old are you?                         | texto              |                         |               |
+| Industry                                 | texto              |                         |               |
+| Job title                                | texto              |                         |               |
+| Additional context on job title          | texto              |                         |               |
+| Annual salary                            | numérica           |                         |               |
+| Other monetary comp                      | numérica           |                         |               |
+| Currency                                 | texto              |                         |               |
+| Currency - other                         | texto              |                         |               |
+| Additional context on income             | texto              |                         |               |
+| Country                                  | texto (geográfica) |                         |               |
+| State                                    | texto (geográfica) |                         |               |
+| City                                     | texto (geográfica) |                         |               |
+| Overall years of professional experience | texto              |                         |               |
+| Years of experience in field             | texto              |                         |               |
+| Highest level of education completed     | texto              |                         |               |
+| Gender                                   | texto              |                         |               |
+| Race                                     | texto              |                         |               |
 
 #### Variables luego de limpieza y modelamiento
 

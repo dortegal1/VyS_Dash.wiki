@@ -8,6 +8,10 @@ Datos disponibles: [data_salary_survey_ask_a_manager](https://docs.google.com/sp
 
 <img width="996" alt="image" src="https://user-images.githubusercontent.com/92416839/153792221-b0f9cdbc-7b0b-419e-a5b1-c93e891599fa.png">
 
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/92416839/153795234-7f079d13-1b79-4427-8d0b-55121aada596.png">
+
+<img width="999" alt="image" src="https://user-images.githubusercontent.com/92416839/153795289-90dcdcf2-fa53-4cfa-80ae-84f730916ba8.png">
+
 
 #### Variables en Base de Datos Original
 

@@ -4,6 +4,9 @@ La iniciativa [Ask a Manager](https://www.askamanager.org/2021/04/how-much-money
 
 Datos disponibles: [data_salary_survey_ask_a_manager](https://docs.google.com/spreadsheets/d/1IPS5dBSGtwYVbjsfbaMCYIWnOuRmJcbequohNxCyGVw/edit?resourcekey#gid=1625408792)
 
+#### Dashboard generado
+
+
 #### Variables en Base de Datos Original
 
 | Nombre de variable                       | Tipo de Variable   | Descripción de variable | Observaciones |

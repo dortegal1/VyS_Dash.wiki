@@ -28,4 +28,28 @@ Datos disponibles: [data_salary_survey_ask_a_manager](https://docs.google.com/sp
 
 #### Variables luego de limpieza y modelamiento
 
+| Nombre de variable                       | Tipo de Variable | Descripción de variable | Observaciones |
+| ---------------------------------------- | ---------------- | ----------------------- | ------------- |
+| id                                       |                  |                         |               |
+| Timestamp                                |                  |                         |               |
+| How old are you?                         |                  |                         |               |
+| Industry                                 |                  |                         |               |
+| Job title                                |                  |                         |               |
+| Additional context on job title          |                  |                         |               |
+| Annual salary                            |                  |                         |               |
+| Other monetary comp                      |                  |                         |               |
+| Currency                                 |                  |                         |               |
+| Currency - other                         |                  |                         |               |
+| TRM\_COP                                 |                  |                         |               |
+| Annual salary\_COP                       |                  |                         |               |
+| Additional context on income             |                  |                         |               |
+| Country                                  |                  |                         |               |
+| State                                    |                  |                         |               |
+| City                                     |                  |                         |               |
+| Overall years of professional experience |                  |                         |               |
+| Years of experience in field             |                  |                         |               |
+| Highest level of education completed     |                  |                         |               |
+| Gender                                   |                  |                         |               |
+| Race                                     |                  |                         |               |
+
 #### Proceso para limpieza y modelamiento de datos

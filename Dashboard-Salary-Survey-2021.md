@@ -6,9 +6,8 @@ Datos disponibles: [data_salary_survey_ask_a_manager](https://docs.google.com/sp
 
 #### Dashboard generado
 
-[dashboard](https://prod-useast-b.online.tableau.com/#/site/uniandesmiad/workbooks/401485?:origin=card_share_link)
+<img width="996" alt="image" src="https://user-images.githubusercontent.com/92416839/153792221-b0f9cdbc-7b0b-419e-a5b1-c93e891599fa.png">
 
-<script type='text/javascript' src='https://prod-useast-b.online.tableau.com/javascripts/api/viz_v1.js'></script><div class='tableauPlaceholder' style='width: 1000px; height: 827px;'><object class='tableauViz' width='1000' height='827' style='display:none;'><param name='host_url' value='https%3A%2F%2Fprod-useast-b.online.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='&#47;t&#47;uniandesmiad' /><param name='name' value='Dashboard_Semana_3_AVGSalary&#47;Dashboard1-2' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='showAppBanner' value='false' /></object></div>
 
 #### Variables en Base de Datos Original
 

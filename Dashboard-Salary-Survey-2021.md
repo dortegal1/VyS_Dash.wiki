@@ -64,7 +64,7 @@ Los datos disponibles y utilizados en el análisis a continuación se encuentran
 
 #### Proceso para limpieza y modelamiento de datos
 
-**1. Limpieza de campo de país y ciudad**
+**Limpieza de campo de país y ciudad**
 
 Utilizando Python se realizó limpieza del campo de país homologando todas las posibles respuestas de los encuestados y que correspondían al mismo país pero podrían estar escritos de diferentes formas.
 
@@ -76,3 +76,18 @@ A continuación un ejemplo de algunas opciones encontradas:
 
 `data2 = data.replace(dic_countries)`
 
+Con respecto al campo ciudad se identificaron más de 5.000 diferentes opciones únicas de ciudades, por lo tanto el archivo con el país homologado se llevó a excel para poder continuar las depuraciones. 
+Tomando como referente todos los posibles valores únicos se comienza de forma manual a filtrar y homologar las posibles ciudades hasta lograr un nivel de homologacion aceptable.
+
+**Crear campo salario anual convertido a pesos colombianos.**
+
+Primero se identifica en el campo currency la moneda en la cual se encuentra registrada el salario asociado, luego con ayuda de Google se busca la TRM del día en que se respondió la encuesta (27-28 de abril de 2021) y se registra en el campo nuevo creado TRM_COP.
+Una vez se cuenta con esta informació para todos los registros se realiza la multiplicacion de TRM_COP y Annual Salary, y se registra en el nuevo campo Annual Salary_COP.
+
+**Otras homologaciones**
+
+El campo Industry también debió homologarse de forma manual (de la misma forma como se trabajó con la ciudad) para poder lograr análisis pertinentes.
+
+De la misma forma se eliminaron de la base de datos inicial aquellos registros con inconsistencias que no permitían homologar y además generaban problemas en variables numéricas como el salario. A continuación algunos ejemplos:
+
+![image](https://user-images.githubusercontent.com/92416839/153797440-d77bb401-dbf1-43ec-942c-69e90e886120.png)
